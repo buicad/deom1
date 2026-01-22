@@ -2,4 +2,5 @@
 chroma_db/
 logs/
 md5.text
+.DS_Store
 
